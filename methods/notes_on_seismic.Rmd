@@ -1,0 +1,13 @@
+---
+title: "SEISMIC Meta-Analysis Data Processing"
+#author: "Your Name"
+date: "`r Sys.Date()`"
+output: html_document
+---
+
+## SEISMIC data types  
+
+## `tremoR`: an R package for SEISMIC data processing  
+
+
+
